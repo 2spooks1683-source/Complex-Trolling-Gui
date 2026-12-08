@@ -183,7 +183,7 @@ touchFlingBtn.MouseButton1Click:Connect(function()
 end)
 
 characterScaleBtn.MouseButton1Click:Connect(function()
-	local player = game:GetService("Players").LocalPlayer local character = player.Character or player.CharacterAdded:Wait() character:ScaleTo(1.2)
+	local player = game:GetService("Players").LocalPlayer local character = player.Character or player.CharacterAdded:Wait() character:ScaleTo(1.4)
 end)
 
 resizeCharBtn.MouseButton1Click:Connect(function()
